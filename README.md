@@ -76,6 +76,7 @@ Core capabilities spanning IT/OT security, critical infrastructure protection, m
 
 #### 📚 Governance, Risk & Compliance
 ![ISO 27001](https://img.shields.io/badge/ISO_27001-Information_Security-blue)
+![IEC 62443](https://img.shields.io/badge/IEC_62443-Industrial_Cybersecurity-orange)
 ![NIST CSF](https://img.shields.io/badge/NIST-Cybersecurity_Framework-green)
 ![Risk Management](https://img.shields.io/badge/Risk_Management-Assessment-yellow)
 
