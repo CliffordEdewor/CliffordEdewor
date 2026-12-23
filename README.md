@@ -157,8 +157,9 @@ Leadership experience spanning institutional, national, and professional cyberse
 ---
 
 ### 🏛️ Professional Memberships
-- **Cyber Security Experts Association of Nigeria (CSEAN)** — Professional Member
-- **Nigeria Computer Society (NCS)** — Associate Member
+- **[Control System Cyber Security Association International ((CS)²AI)](https://cs2ai.org)** - Associate Member
+- **[Cyber Security Experts Association of Nigeria (CSEAN)](https://csean.org.ng)** - Professional Member
+- **[Nigeria Computer Society (NCS)](https://ncs.org.ng)** - Associate Member
 
 ---
 
