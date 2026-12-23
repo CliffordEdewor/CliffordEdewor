@@ -110,17 +110,17 @@ A Cisco Packet Tracer project demonstrating how hubs broadcast all traffic and h
 
 ### 📊 Highlights & Achievements
 
-- 🏆 **Winner, CSEAN Rising Star of the Year 2026**, awarded by the [Cyber Security Experts Association of Nigeria (CSEAN)](https://csean.org.ng/) for emerging leadership in cybersecurity and workforce development.
+- 🏆 **Winner, CSEAN Rising Star of the Year 2026**, awarded by the [Cyber Security Experts Association of Nigeria (CSEAN)](https://csean.org.ng/) for impact in critical infrastructure protection and cybersecurity workforce development.
+
+- 🛡️ **Safeguarded safety-critical mining IT/OT operations**, leading security monitoring, vulnerability assessments, and incident triage while supporting **IEC 62443, ISO/IEC 27001, and NIST-aligned controls** across OT networks, control-room workstations, and field wireless infrastructure without disrupting production.
 
 - 🗳️ Coordinated election cybersecurity operations across **192 polling units and 10 registration areas** during Nigeria’s 2023 General Elections, connecting field teams to the Situation Room and training **200+ polling personnel** on secure electoral technology.
 
-- 📘 Served as an **Expert Cybersecurity Advisor** to Unicus Campus, designing its core training curriculum around real-world threat scenarios and practical competencies. The programme has trained **50+ emerging professionals** to date.
+- 🎓 Trained and mentored **1,000+ learners** through PTI, GMA, and the [National Information Technology Development Agency (NITDA)](https://nitda.gov.ng) [3MTT](https://nitda.gov.ng) cybersecurity programme, with **~20%** of 3MTT participants earning ISC2 CC or CompTIA Security+ certifications, securing internships, or landing entry-level roles.
 
-- ☁️ **Led the technical preparation, live inspection presentation, and operational readiness** of GMA's Networking and Cloud Computing Laboratory, contributing to [National Board for Technical Education (NBTE)](https://web.nbte.gov.ng/) approval for the **Academy's first HND programmes**.
+- ☁️ **Led the technical preparation, live inspection presentation, and operational readiness** of [Global Maritime Academy](https://gma.edu.ng)'s Networking & Cloud Computing Laboratory and supervised applied cybersecurity capstone projects, contributing to [National Board for Technical Education (NBTE)](https://nbte.gov.ng) approval for the Academy's first HND programmes.
 
-- 🎓 Trained and mentored **1,000+ learners** through PTI, GMA, and the [National Information Technology Development Agency (NITDA)](https://nitda.gov.ng) 3MTT cybersecurity programme, delivering hands-on infrastructure labs with **~20%** of [3MTT](https://3mtt.nitda.gov.ng/) participants earning ISC2 CC or CompTIA Security+ certifications, securing internships, or landing entry-level roles.
-
-- 🔐 **Supervised applied cybersecurity and networking capstone projects** at [Global Maritime Academy](https://gma.edu.ng), strengthening students' practical technical skills.
+- 📘 Served as an **Expert Cybersecurity Advisor** to Unicus Campus, designing its core training curriculum around real-world threat scenarios and practical competencies that have trained **50+ emerging professionals** to date.
 
 - 🎖️ Served as the **Inaugural HND President** of the [Nigeria Association of Computing Students (NACOS)](https://nacos.org.ng/) PTI Chapter, establishing governance structures and leading student initiatives in cybersecurity and emerging technologies.
 
