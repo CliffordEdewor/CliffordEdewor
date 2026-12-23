@@ -128,13 +128,14 @@ A Cisco Packet Tracer project demonstrating how hubs broadcast all traffic and h
 
 ### 📸 Leadership in Action
 
-**Leadership experience spanning institutional, national, and professional cybersecurity initiatives, driving capacity development and digital resilience.**
+Leadership experience spanning institutional, national, and professional cybersecurity initiatives, driving capacity development and digital resilience.
 
 #### 🏆 Industry Recognition & Professional Impact
 <p align="center">
   <img src="images/CSEAN-Rising-Star.jpeg" alt="CSEAN Rising Star of the Year 2026 Recognition" width="100%" />
 <br/>
-<em>Recognised by the Cyber Security Experts Association of Nigeria (CSEAN) with the Rising Star of the Year 2026 Award.</em>
+<em>Recognized as the 2026 CSEAN Rising Star of the Year, selected from 3 finalists (270+ nominees) by an international panel across the US, UK, Qatar & Nigeria for impact in critical infrastructure protection, IT/OT security operations, election cybersecurity, and training 1,000+ learners.
+</em>
 </p> 
 
 #### 🧠 Cybersecurity Workforce Development & National Impact  
