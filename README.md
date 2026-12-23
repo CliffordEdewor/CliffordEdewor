@@ -143,7 +143,7 @@ Leadership experience spanning institutional, national, and professional cyberse
   <img src="images/3mtt-training.jpg" alt="Clifford facilitating cybersecurity training under NITDA 3MTT" width="49.5%" />
   <img src="images/3mtt-laptops.jpg" alt="3MTT trainees who won national laptop awards" width="48%" />
 <br/> 
-<em>Delivered hands-on cybersecurity training under NITDA's 3 Million Technical Talent (3MTT) Programme, enabling learners to achieve internationally recognised certifications, internships, entry-level cybersecurity roles, and national recognition.</em>
+<em>Delivered hands-on cybersecurity training under NITDA's 3 Million Technical Talent (3MTT) Programme, enabling learners to achieve internationally recognized certifications, internships, entry-level cybersecurity roles, and national recognition.</em>
 </p>
 
 #### 🏫 Institutional Development & Technical Leadership
