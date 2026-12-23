@@ -38,7 +38,7 @@
 
 Recognized as the **2026 CSEAN Rising Star of the Year**, selected as the sole recipient from over 270 nominations by an international panel of cybersecurity leaders across the US, UK, Qatar, and Nigeria for impact in critical infrastructure protection and cybersecurity workforce development.
 
-As an **IT/OT Security Operations Officer** within a safety-critical mining operation, I help safeguard operational technology (OT) networks, control-room workstations, industrial field infrastructure, and enterprise systems while promoting workforce cybersecurity awareness. My work focuses on security monitoring, incident response support, vulnerability management, access controls, and the implementation of **IEC 62443, ISO/IEC 27001, and NIST-aligned controls**.
+As an **IT/OT Security Operations Officer** within a safety-critical mining operation, I help safeguard OT networks, control-room workstations, industrial field infrastructure, and enterprise systems while promoting workforce cybersecurity awareness. My work focuses on security monitoring, incident response, vulnerability management, access controls, and the implementation of **IEC 62443, ISO/IEC 27001, and NIST-aligned controls**.
 
 My experience spans **industrial cybersecurity, election cybersecurity, detection engineering, cloud security, and Agentic AI security**, including designing and securing agentic AI workflows using **Amazon Bedrock AgentCore, AWS Cognito, Strands Agents, and the Model Context Protocol (MCP)**.
 
