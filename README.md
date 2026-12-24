@@ -138,19 +138,13 @@ Leadership experience spanning institutional, national, and professional cyberse
 </em>
 </p> 
 
-
 #### 🛡️ Industrial IT/OT Security Operations & Site Resilience
 <p align="center">
-  <img src="Cybersecurity Awareness Briefing" width="48%" alt="IT/OT Security Operations & Network Infrastructure" />
-  <img src="OT Cybersecurity Field Operations" width="48%" alt="Field Operations in Safety-Critical Mining Environment" />
-</p>
-
-<p align="center">
+  <img src="images/Cybersecurity%20Awareness%20Briefing.jpg" alt="HSE and Cybersecurity Awareness Briefing" width="64.5%" />
+  <img src="images/OT%20Cybersecurity%20Field%20Operations.jpg" alt="Field Operations in Safety-Critical Mining Environment" width="32.5%" />
+  <br/>
   <em>Safeguarding IT/OT networks, control-room systems, and field infrastructure while promoting HSE and cybersecurity compliance across a safety-critical mining operation.</em>
 </p>
-
-
-
 
 #### 🧠 Cybersecurity Workforce Development & National Impact  
 <p align="center">
