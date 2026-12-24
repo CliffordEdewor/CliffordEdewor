@@ -138,6 +138,20 @@ Leadership experience spanning institutional, national, and professional cyberse
 </em>
 </p> 
 
+
+#### 🛡️ Industrial IT/OT Security Operations & Site Resilience
+<p align="center">
+  <img src="Cybersecurity Awareness Briefing" width="48%" alt="IT/OT Security Operations & Network Infrastructure" />
+  <img src="OT Cybersecurity Field Operations" width="48%" alt="Field Operations in Safety-Critical Mining Environment" />
+</p>
+
+<p align="center">
+  <em>Safeguarding IT/OT networks, control-room systems, and field infrastructure while promoting HSE and cybersecurity compliance across a safety-critical mining operation.</em>
+</p>
+
+
+
+
 #### 🧠 Cybersecurity Workforce Development & National Impact  
 <p align="center">
   <img src="images/3mtt-training.jpg" alt="Clifford facilitating cybersecurity training under NITDA 3MTT" width="49.5%" />
