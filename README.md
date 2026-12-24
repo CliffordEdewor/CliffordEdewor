@@ -61,7 +61,7 @@ Core capabilities spanning IT/OT security, critical infrastructure protection, m
 #### 🏭 Industrial Security
 
 ![Operational Technology](https://img.shields.io/badge/Operational%20Technology-OT-blue)
-![ICS Security](https://img.shields.io/badge/ICS-Security-green)
+![Industrial Cybersecurity](https://img.shields.io/badge/Industrial-Cybersecurity-green)
 ![Industrial Networks](https://img.shields.io/badge/Industrial-Networks-orange)
 ![Network Segmentation](https://img.shields.io/badge/Network-Segmentation-red)
 
@@ -112,7 +112,7 @@ A Cisco Packet Tracer project demonstrating how hubs broadcast all traffic and h
 
 - 🏆 **Winner, CSEAN Rising Star of the Year 2026**, awarded by the [Cyber Security Experts Association of Nigeria (CSEAN)](https://csean.org.ng/) for impact in critical infrastructure protection and cybersecurity workforce development.
 
-- 🛡️ **Safeguarded safety-critical mining IT/OT operations**, leading security monitoring, vulnerability assessments, and incident triage while supporting **IEC 62443, ISO/IEC 27001, and NIST-aligned controls** across OT networks, control-room workstations, and field wireless infrastructure without disrupting production.
+- 🛡️ **Safeguarded safety-critical mining IT/OT operations**, conducting security monitoring, vulnerability assessments, and incident triage while supporting **IEC 62443, ISO/IEC 27001, and NIST-aligned controls** across OT networks, control-room workstations, and field wireless infrastructure without disrupting production.
 
 - 🗳️ Coordinated election cybersecurity operations across **192 polling units and 10 registration areas** during Nigeria’s 2023 General Elections, connecting field teams to the Situation Room and training **200+ polling personnel** on secure electoral technology.
 
@@ -151,7 +151,7 @@ Leadership experience spanning institutional, national, and professional cyberse
   <img src="images/3mtt-training.jpg" alt="Clifford facilitating cybersecurity training under NITDA 3MTT" width="49.5%" />
   <img src="images/3mtt-laptops.jpg" alt="3MTT trainees who won national laptop awards" width="48%" />
 <br/> 
-<em>Delivered hands-on cybersecurity training under NITDA's 3 Million Technical Talent (3MTT) Programme, enabling learners to achieve internationally recognized certifications, internships, entry-level cybersecurity roles, and national recognition.</em>
+<em>Delivered hands-on cybersecurity training under NITDA's 3MTT Programme, guiding learners to earn industry-recognized certifications (ISC2 CC, CompTIA Security+), secure entry-level roles, and win national laptop awards.</em>
 </p>
 
 #### 🏫 Institutional Development & Technical Leadership
@@ -159,7 +159,7 @@ Leadership experience spanning institutional, national, and professional cyberse
   <img src="images/GMA_Networking_Lab.jpg" alt="Clifford leading hands-on networking sessions at Global Maritime Academy" width="48%" />
   <img src="images/GMA_Students_Group.jpg" alt="Clifford mentoring students at Global Maritime Academy" width="48%" />
 <br/>  
-<em>Delivered hands-on cybersecurity and networking instruction while leading the technical preparation and operational readiness of the Networking Laboratory, enabling the approval and launch of the institution's first HND programmes in Networking and Cloud Computing.</em>
+<em>Delivered hands-on cybersecurity and networking instruction while leading the technical readiness of the Networking Laboratory, contributing to NBTE approval for Global Maritime Academy's inaugural HND programmes.</em>
 </p>
 
 ---
