@@ -112,7 +112,7 @@ A Cisco Packet Tracer project demonstrating how hubs broadcast all traffic and h
 
 - 🏆 **Winner, CSEAN Rising Star of the Year 2026**, awarded by the [Cyber Security Experts Association of Nigeria (CSEAN)](https://csean.org.ng/) for impact in critical infrastructure protection and cybersecurity workforce development.
 
-- 🛡️ **Safeguarded safety-critical mining IT/OT operations**, conducting security monitoring, vulnerability assessments, and incident triage while supporting **IEC 62443, ISO/IEC 27001, and NIST-aligned controls** across OT networks, control-room workstations, and field wireless infrastructure without disrupting production.
+- 🛡️ **Safeguarded safety-critical mining IT/OT operations**, conducting security monitoring, vulnerability assessments, and incident triage while implementing **IEC 62443, ISO/IEC 27001, and NIST-aligned controls** across OT networks, control-room workstations, and field wireless infrastructure without disrupting production.
 
 - 🗳️ Coordinated election cybersecurity operations across **192 polling units and 10 registration areas** during Nigeria’s 2023 General Elections, connecting field teams to the Situation Room and training **200+ polling personnel** on secure electoral technology.
 
